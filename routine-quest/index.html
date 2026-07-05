@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="description" content="RoutineQuest — Build better habits with gamification. Track routines, earn XP, unlock badges, and maintain streaks.">
+  <meta name="theme-color" content="#0a0a1a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>RoutineQuest — Gamified Routine Tracker</title>
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🗡️</text></svg>">
+</head>
+<body>
+
+  <!-- App Container -->
+  <div class="app-container" id="app-container">
+
+    <!-- ========== DASHBOARD PAGE ========== -->
+    <div class="page active" id="page-dashboard">
+      <div id="page-dashboard-content">
+        <!-- Rendered by app.js -->
+        <div class="page-header">
+          <div>
+            <div class="greeting">Loading...</div>
+            <h1>Dashboard</h1>
+          </div>
+        </div>
+        <div class="loading-skeleton">
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========== ROUTINES PAGE ========== -->
+    <div class="page" id="page-routines">
+      <div id="page-routines-content">
+        <!-- Rendered by app.js -->
+      </div>
+    </div>
+
+    <!-- ========== PROFILE PAGE ========== -->
+    <div class="page" id="page-profile">
+      <div id="page-profile-content">
+        <!-- Rendered by profile.js -->
+      </div>
+    </div>
+
+    <!-- ========== SETTINGS PAGE ========== -->
+    <div class="page" id="page-settings">
+      <div id="page-settings-content">
+        <!-- Rendered by settings.js -->
+      </div>
+    </div>
+
+  </div>
+
+  <!-- FAB - Add Routine Button -->
+  <button class="fab" id="fab-add" aria-label="Add new routine" title="Add new routine">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+      <line x1="12" y1="5" x2="12" y2="19"></line>
+      <line x1="5" y1="12" x2="19" y2="12"></line>
+    </svg>
+  </button>
+
+  <!-- Bottom Navigation Bar -->
+  <nav class="nav-bar" id="main-nav" aria-label="Main navigation">
+    <button class="nav-item active" data-page="dashboard" id="nav-dashboard" aria-label="Dashboard">
+      <span class="nav-icon">🏠</span>
+      <span class="nav-label">Home</span>
+    </button>
+    <button class="nav-item" data-page="routines" id="nav-routines" aria-label="Routines">
+      <span class="nav-icon">📋</span>
+      <span class="nav-label">Routines</span>
+    </button>
+    <button class="nav-item" data-page="profile" id="nav-profile" aria-label="Profile">
+      <span class="nav-icon">👤</span>
+      <span class="nav-label">Profile</span>
+    </button>
+    <button class="nav-item" data-page="settings" id="nav-settings" aria-label="Settings">
+      <span class="nav-icon">⚙️</span>
+      <span class="nav-label">Settings</span>
+    </button>
+  </nav>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Scripts (load order matters) -->
+  <script src="js/store.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/gamification.js"></script>
+  <script src="js/routines.js"></script>
+  <script src="js/alarm.js"></script>
+  <script src="js/profile.js"></script>
+  <script src="js/settings.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>
